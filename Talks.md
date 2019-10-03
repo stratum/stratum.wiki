@@ -1,5 +1,7 @@
 # Stratum Talks
 
+Here is a collection of talks given by the community about Stratum. There are also [tutorials](https://github.com/stratum/tutorial/blob/master/README.md) available if you are getting started.
+
 ## ONF Connect 2019 (Sept. 11 - 12, 2019)
 
 | Title | Speaker | Links |
@@ -13,16 +15,10 @@
 | Leveraging P4 to Automatically Validate Network Switches | Stefan Heule (Google) | [Slides](https://www.opennetworking.org/wp-content/uploads/2019/09/2.30pm-Stefan-Heule-P4-Presentation.pdf), [Video](https://vimeo.com/361223970) |
 | Test Vector Framework for Stratum Enabled Switches | Abhilash Endurthi & You Wang (ONF) | [Slides](https://www.opennetworking.org/wp-content/uploads/2019/09/3.00pm-Abhilash-Endurthi-Test-Vectors.pdf), [Video](https://vimeo.com/361225907) |
 
-## ONF Connect 2018 (December 2018)
+## ONF Connect 2018 (December 4-6, 2018)
 | Title | Speaker | Links |
 |-------|---------|-------|
+| Stratum – Overview, Interfaces, and Architecture | Brian O'Connor | [Slides](https://www.opennetworking.org/wp-content/uploads/2018/12/Stratum_-An-Overview.pdf), [Video](https://vimeo.com/306574577/90d146535f) |
 | Leveraging Stratum to Achieve Fast P4 Program Swap on Tofino | Antonin Bas (Barefoot Networks) | [Slides](https://www.opennetworking.org/wp-content/uploads/2018/12/Tofino_Fast_Refresh.pdf), [Video](https://vimeo.com/306574581/4463ed8390) |
 | Delivering the Disaggregated Whitebox Solution with Open Source | David Fermor, Tiffany Chiang & Krishna Kolakaluri (Delta) | [Slides](https://www.opennetworking.org/wp-content/uploads/2018/12/Stratum-on-Whitebox-Switches.pdf), [Video](https://vimeo.com/306574586/117d872317) |
-
-Overview Slideshow
-Overview Video
-Stratum Interfaces Explained
-Stratum Architecture
-Black Box Testing of Stratum Enabled Switches
-
-There are also [tutorials](https://github.com/stratum/tutorial/blob/master/README.md) available.
+| Black Box Testing of Stratum Enabled Switches | Alireza Ghaffarkhah & Tomek Madejski (Google) | [Video](https://vimeo.com/307167637/e1117a14ac) |
