@@ -5,6 +5,7 @@
 | Title | Speaker | Links |
 |-------|---------|-------|
 | Stratum Overview & Update | Brian O'Connor (ONF) | [Slides](https://www.opennetworking.org/wp-content/uploads/2019/09/2.00pm-Brian-OConnor-Stratum.pdf), [Video](https://vimeo.com/360359821) |
+| Next-Gen SDN Stack Plenary | Timon Sloane, Brian O'Connor & Tom Vachuska (ONF), Nate Foster (Cornell) | [Slides](https://www.opennetworking.org/wp-content/uploads/2019/09/Connect-2019-NG-SDN.pdf), [Video](https://vimeo.com/359680444) |
 | An Overview of gNMI Support in Stratum | Yi Tseng (ONF) | [Slides](https://www.opennetworking.org/wp-content/uploads/2019/09/2.30pm-Yi-Tseng-gNMI-Support-in-Stratum.pdf), [Video](https://vimeo.com/360692953) |
 | Stratum’s Phal Attribute DB: What Is It Good For? | Craig Stevens (Dell) | [Slides](https://www.opennetworking.org/wp-content/uploads/2019/09/3.00pm-Craig-Stevens-Stratums-Phal-Attribute-DB.pdf), [Video](https://vimeo.com/360362890) |
 | P4 on FPM Switches with Stratum | Max Pudelko (ONF) | [Slides](https://www.opennetworking.org/wp-content/uploads/2019/09/3.30pm-Max-Pudelko-Stratum-FPM-Compiler.pdf), [Video](https://vimeo.com/360365536) |
