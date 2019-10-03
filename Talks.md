@@ -23,7 +23,7 @@ Here is a collection of talks given by the community about Stratum. There are al
 | Delivering the Disaggregated Whitebox Solution with Open Source | David Fermor, Tiffany Chiang & Krishna Kolakaluri (Delta) | [Slides](https://www.opennetworking.org/wp-content/uploads/2018/12/Stratum-on-Whitebox-Switches.pdf), [Video](https://vimeo.com/306574586/117d872317) |
 | Black Box Testing of Stratum Enabled Switches | Alireza Ghaffarkhah & Tomek Madejski (Google) | [Video](https://vimeo.com/307167637/e1117a14ac) |
 
-## Misc
+## Miscellaneous
 | Title | Speaker | Event | Links |
 |-------|---------|-------|-------|
 | Stratum Architecture Details | Yi Tseng (ONF) | Developer Day @ Tencent (Nov. 17, 2018) |[Slides](https://drive.google.com/file/d/1bRBLr0z5gheIvl95N_gP2GslRdO-btLW/view) |
