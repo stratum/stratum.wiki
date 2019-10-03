@@ -24,4 +24,4 @@ Stratum Interfaces Explained
 Stratum Architecture
 Black Box Testing of Stratum Enabled Switches
 
-There are also [tutorials](./tutorials) available.
+There are also [tutorials](https://github.com/stratum/tutorial/blob/master/README.md) available.
