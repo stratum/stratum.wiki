@@ -2,9 +2,6 @@
 For technical discussion or questions,
 https://lists.stratumproject.org/listinfo/stratum-dev
 
-For non-technical discussion regarding the project,
-https://lists.stratumproject.org/listinfo/stratum-members
-
 ### Slack
 If you'd like join our Slack group, you can request an invitation with [slackin](https://slackin.stratumproject.org/). 
 
