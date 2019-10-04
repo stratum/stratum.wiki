@@ -14,7 +14,6 @@ The Technical Steering Team is the group of people responsible for the technical
 * Create project teams or working groups as needed
 
 ## TST Elections
-[[TST Election Q2 2019]]
 ### Next Election Dates
  10/3/19 - 10/18/19: Nominations and voting list creation<br/>
  10/21/19 - 11/1/19: Voting
