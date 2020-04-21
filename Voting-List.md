@@ -1,0 +1,57 @@
+For the Q2 2020 TST Election:
+
+* Abhilash Endurthi 
+* Alireza Ghaffarkhah 
+* Andrea Campanella 
+* Antonin Bas 
+* Arkadiy Shapiro 
+* Bill Snow 
+* Bohdan Oheruk 
+* Brian O'Connor 
+* Carmelo Cascone 
+* Chris Sommers 
+* Craig Stevens 
+* David Bainbridge 
+* Devjit Gopalpur 
+* Guru Parulkar 
+* Habeeb Mohammed 
+* Hsuan-Chung Lee 
+* Jeff Catlin 
+* Jeffrey Townsend 
+* Jon Hall 
+* Kamal Krishna Bhatt 
+* Krishna Kolakaluri 
+* Leonid Khedyk 
+* Maksym Polovyi 
+* Maksym Tropets 
+* Marcel Kuo 
+* Mark Cannon 
+* Mary Thengvall 
+* Max Polovyi 
+* Maximilian Pudelko 
+* Michel Geensen 
+* Michelle Roth 
+* Ming-Hung Wang 
+* Murali Krishna 
+* Narada Hess 
+* Niloofar Toorchi 
+* Oleksandr Yashchuk 
+* Phani Karanam 
+* Rajesh Pandey 
+* Ravi Chalamcharla 
+* Remi Pelland 
+* Rich Renner 
+* Rohan Tibrewal 
+* Sander Tolsma 
+* Sandesh Kumar Sodhi 
+* Sunil Srivastava 
+* Tiffany Chiang 
+* Tom Everman 
+* Tomek Madejski 
+* Uyen Chau 
+* Venkat Pullela 
+* Volodymyr Veskera 
+* Wataru Ishida 
+* Yi Tseng 
+* You Wang 
+* Zubin Shah 
