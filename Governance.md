@@ -6,6 +6,8 @@ The Technical Steering Team is the group of people responsible for the technical
 * Alireza Ghaffarkhah
 * TBD Pending Election
 
+_(may be expanded to 5)_
+
 ## TST responsibilities
 * Strategic technical guidance
 * Technical decisions when needed by the community. In general, technical decisions are made regularly in the community channels by lazy consensus. If there is a need for a more formal decision the TST is responsible for making the decision.
