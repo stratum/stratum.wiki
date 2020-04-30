@@ -5,6 +5,7 @@ For the Q2 2020 TST Election:
 * Andrea Campanella 
 * Antonin Bas 
 * Arkadiy Shapiro 
+* Arun Paneri
 * Bill Snow 
 * Bohdan Oheruk 
 * Brian O'Connor 
