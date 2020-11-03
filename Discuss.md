@@ -3,7 +3,7 @@ For technical discussion or questions,
 https://lists.stratumproject.org/listinfo/stratum-dev
 
 ### Slack
-If you'd like join our Slack channel (`#stratum-dev`), you can find it on the [ONF Community Slack Workspace](https://wiki.opennetworking.org/pages/viewpage.action?pageId=572882956). 
+If you'd like join our Slack channel (`#stratum-dev`), you can find it on the [ONF Community Slack Workspace](https://wiki.opennetworking.org/x/DIAlIg). 
 
 ### Project Calendar
 
