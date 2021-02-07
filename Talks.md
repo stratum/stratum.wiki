@@ -2,6 +2,12 @@
 
 Here is a collection of talks given by the community about Stratum. There are also [tutorials](https://github.com/stratum/tutorial/blob/master/README.md) available if you are getting started.
 
+## Stratum Techinar 2021 (Jan. 26, 2021)
+
+| Title | Speaker | Links |
+|-------|---------|-------|
+| Stratum Overview and Highlights of v20.12 Release | Brian O'Connor, Max Pudelko (ONF) | [Slides](https://drive.google.com/file/d/1rfjxFjkeN_iE11cHAoqFzKh1yVf_zNoI/view?usp=sharing), [Video](https://www.youtube.com/watch?v=_XtOUHU55EE) |
+
 ## ONF Connect 2019 (Sept. 11 - 12, 2019)
 
 | Title | Speaker | Links |
