@@ -24,7 +24,7 @@ Here is a collection of talks given by the community about Stratum. There are al
 ## ONF Connect 2018 (December 4-6, 2018)
 | Title | Speaker | Links |
 |-------|---------|-------|
-| Stratum – Overview, Interfaces, and Architecture | Brian O'Connor | [Slides](https://www.opennetworking.org/wp-content/uploads/2018/12/Stratum_-An-Overview.pdf), [Video](https://vimeo.com/306574577/90d146535f) |
+| Stratum – Overview, Interfaces, and Architecture | Brian O'Connor | [Slides](https://www.opennetworking.org/wp-content/uploads/2018/12/Stratum_-An-Overview.pdf), [Video](https://www.youtube.com/watch?v=iKpOVxG954w) |
 | Leveraging Stratum to Achieve Fast P4 Program Swap on Tofino | Antonin Bas (Barefoot Networks) | [Slides](https://www.opennetworking.org/wp-content/uploads/2018/12/Tofino_Fast_Refresh.pdf), [Video](https://www.youtube.com/watch?v=qlwIlw0dxJk) |
 | Delivering the Disaggregated Whitebox Solution with Open Source | David Fermor, Tiffany Chiang & Krishna Kolakaluri (Delta) | [Slides](https://www.opennetworking.org/wp-content/uploads/2018/12/Stratum-on-Whitebox-Switches.pdf), [Video](https://www.youtube.com/watch?v=F_Bnjtm6v4c) |
 | Black Box Testing of Stratum Enabled Switches | Alireza Ghaffarkhah & Tomek Madejski (Google) | [Video](https://www.youtube.com/watch?v=ymFobgDL6xY) |
