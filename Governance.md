@@ -17,8 +17,8 @@ The Technical Steering Team is the group of people responsible for the technical
 
 ## TST Elections
 ### Next Election Dates
- 4/15/20 - 5/7/20: Nominations and voting list creation<br/>
- 5/10/20 - 5/21/20: Voting
+ 4/15/21 - 5/7/21: Nominations and voting list creation<br/>
+ 5/10/21 - 5/21/21: Voting
 ### Voting eligibility
 First, make sure you are on the voting list. All contributors (code, tests, documentation, leadership) to the Stratum project to date are eligible to vote. If you are not on the list but feel you should be, send a note to `Jo Marcus <jo@opennetworking.org>` with your name, email, and reason for being included.
 
