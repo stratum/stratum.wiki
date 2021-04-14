@@ -4,9 +4,9 @@ The Technical Steering Team is the group of people responsible for the technical
 ## TST members
 * Brian O'Connor, TST lead
 * Alireza Ghaffarkhah
-* TBD Pending Election
-
-_(may be expanded to 5)_
+* Craig Stevens
+* Max Pudelko
+* Yi Tseng
 
 ## TST responsibilities
 * Strategic technical guidance
