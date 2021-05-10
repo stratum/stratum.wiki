@@ -11,7 +11,7 @@ Here is a collection of talks given by the community about Stratum. There are al
 ## ONF Webinar 2020 (Mar. 17, 2020)
 | Title | Speaker | Links |
 |-------|---------|-------|
-| ONF Open Source Solutions Enable Data Center Interconnect and Broadband Access | Brian O'Connor et al. | [Video](https://www.youtube.com/watch?v=97ChNKpO-wM) |
+| ONF Open Source Solutions Enable Data Center Interconnect and Broadband Access | ONF Team | [Video](https://www.youtube.com/watch?v=97ChNKpO-wM) |
 
 ## ONF Connect 2019 (Sept. 11 - 12, 2019)
 
