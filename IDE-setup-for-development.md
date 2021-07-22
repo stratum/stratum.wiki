@@ -43,7 +43,7 @@ To import the stratum project, click **File/Open...** and choose the Stratum fol
 
 #### Setup IDE (Optional)
 
-The IDE requires optional configuration for auto-complete, code navigation, coding style, and so on.
+The IDE requires optional configuration for auto-complete, code navigation, coding style, test coverage, and so on.
 
 To add config for Stratum project, create a JSON file `settings.json` under `.vscode` directory and put the following:
 
@@ -60,7 +60,11 @@ To add config for Stratum project, create a JSON file `settings.json` under `.vs
         "${workspaceFolder}/bazel-genfiles/stratum/**",
         "${workspaceFolder}/bazel-genfiles/external/*/**"
     ],
-    "C_Cpp.default.intelliSenseMode": "clang-x64"
+    "C_Cpp.default.intelliSenseMode": "clang-x64",
+    "coverage-gutters.coverageFileNames": [
+        "_coverage_report.dat"
+    ],
+    "coverage-gutters.coverageBaseDir": "bazel-out/_coverage"
 }
 ```
 
