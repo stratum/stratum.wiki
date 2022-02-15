@@ -23,3 +23,18 @@ The Technical Steering Team is the group of people responsible for the technical
 First, make sure you are on the voting list. All contributors (code, tests, documentation, leadership) to the Stratum project to date are eligible to vote. If you are not on the list but feel you should be, send a note to `Jo Marcus <jo@opennetworking.org>` with your name, email, and reason for being included.
 
 [[Voting List]]
+
+# Core Contributors
+
+Core contributor candidates need to have a demonstrated proficiency with the Stratum codebase and a track record of code reviews. Members of the Technical Steering Team (TST) and existing core contributors will regularly invite people to become new core contributors. Nominations can also be made (including self-nominations) to the Stratum TST (stratum-tst@opennetworking.org) at any time.
+
+See the [Contributing guidelines](https://github.com/stratum/stratum/blob/main/CONTRIBUTING.md#core-contributors) for more details.
+
+## Active Core Contributors
+
+* Abhilash Endurthi
+* Brian O'Connor
+* Carmelo Cascone
+* Max Pudelko
+* Yi Tseng
+
