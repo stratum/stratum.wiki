@@ -28,9 +28,7 @@ First, make sure you are on the voting list. All contributors (code, tests, docu
 
 # Core Contributors
 
-Core contributor candidates need to have a demonstrated proficiency with the Stratum codebase and a track record of code reviews. Members of the Technical Steering Team (TST) and existing core contributors will regularly invite people to become new core contributors. Nominations can also be made (including self-nominations) to the Stratum TST (stratum-tst@opennetworking.org) at any time.
-
-See the [Contributing guidelines](https://github.com/stratum/stratum/blob/main/CONTRIBUTING.md#core-contributors) for more details.
+A “core contributor” is someone who can manage Github issues, approve and merge pull requests, and create new branches in the main repository. See the [Contributing guidelines](https://github.com/stratum/stratum/blob/main/CONTRIBUTING.md#core-contributors) for more details.
 
 ## Active Core Contributors
 
