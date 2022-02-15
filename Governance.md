@@ -24,6 +24,8 @@ First, make sure you are on the voting list. All contributors (code, tests, docu
 
 [[Voting List]]
 
+***
+
 # Core Contributors
 
 Core contributor candidates need to have a demonstrated proficiency with the Stratum codebase and a track record of code reviews. Members of the Technical Steering Team (TST) and existing core contributors will regularly invite people to become new core contributors. Nominations can also be made (including self-nominations) to the Stratum TST (stratum-tst@opennetworking.org) at any time.
